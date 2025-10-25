@@ -1,0 +1,132 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: wheat;
+    /* background-color: rgba(33, 37, 41.0);
+    background-image: url(../images/light_dot.jpg);
+    background-size: 100% 100%;  */
+}
+/* section nav */
+
+
+
+
+
+/* section home */
+
+.home{
+    height: 100vh;
+    background-image: url(../images/intro-bg.jpg);
+    background-size: 100% 100%;
+    position: relative;
+}
+.home-color{
+position: absolute;
+top: 0;
+left: 0;
+bottom: 0;
+right: 0;
+background-color: rgba(0,0,0,.7);
+}
+
+.home .button{
+    position: relative;
+}
+.button .btn{
+    width: 10px;
+    height: 38px;
+    /* border-radius: 33%; */
+    border: 1px solid white;
+    position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: test 5s alternate infinite;
+}
+.btn::after{
+    content: "";
+    width: 4px;
+    background-color: white;
+    height: 4px;
+    border-radius: 50%;
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    
+} 
+
+@keyframes test{
+    0%{
+        bottom: 10%;
+    }
+    20%{
+        bottom: 5%;
+    }
+    60%{
+        bottom: 2%;
+    }
+    80%{
+        bottom: 5%;
+    }
+    100%{
+       bottom: 2%;
+    }
+}
+
+/* section services */
+ .services{
+     padding: 7rem;
+ }
+.serv-cont h4{
+  color:  rgba(102, 102, 102,.5);
+  font-size: 5rem;
+  text-align: center;
+ padding: 4rem;
+
+}
+.serv-cont{
+    position: relative;
+}
+.serv-title h2{
+    color: white;
+    font-size: 2.7rem;
+    text-align: center;
+    margin-top: 6rem;
+} 
+.serv-title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+.serv-text h3{
+    margin-top: 1.2rem;
+}
+.upper-services,.lower-services{
+    background-color: white;
+}
+.serv-icon{
+    position:absolute;
+    top: 6%;
+    right: 50%;
+    transform: translateX(50%);
+    width: 3.4rem;
+    height: 3.4rem;
+    border-radius: 50%;
+    border: .1rem solid white;
+    margin: auto;
+    text-align: center;
+    color: white;
+    font-size: 1.7rem;
+    background-color:  rgba(102, 102, 102,.9);
+}
+
+/* section portfolio */
+.portfolio{
+    padding: 10rem;
+}
+.upper-portfolio img,.lower-portfolio img{
+    width: 100%;
+}
